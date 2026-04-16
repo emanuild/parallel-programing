@@ -24,9 +24,9 @@ public class CustomSemaphoreTest {
 
     @Test
     public void testMultipleAcquireAndRelease() throws InterruptedException {
-        CustomSemaphore semaphore = new CustomSemaphore(5);
+        CustomSemaphore semaphore = new CustomSemaphore(4);
         
-        // Acquire 3 times (less than limit of 5)
+        // Acquire 3 times (less than limit of 4)
         semaphore.acquire();
         semaphore.acquire();
         semaphore.acquire();
